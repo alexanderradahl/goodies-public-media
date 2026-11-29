@@ -1,0 +1,77 @@
+{
+  "title": "Goodies Game Log 5 social covers and captions",
+  "preparedAt": "2026-11-29",
+  "note": "Original approved cover and SRT bytes, unchanged.",
+  "assets": [
+    {
+      "clip": "01-the-game",
+      "kind": "cover",
+      "path": "game-log-5/2026-11-29/covers/01-the-game.jpg",
+      "bytes": 353131,
+      "sha256": "3feaf06968f742353608cadfe6184bb893f016cfa3ed7b4f824a23ffe2986f6b"
+    },
+    {
+      "clip": "01-the-game",
+      "kind": "captionsFile",
+      "path": "game-log-5/2026-11-29/captions/01-the-game.srt",
+      "bytes": 1528,
+      "sha256": "c8edcf292c6f992e56af39ea572d4a64d90e3ae56def55adf68410a1f790a87f"
+    },
+    {
+      "clip": "02-wants-and-fears",
+      "kind": "cover",
+      "path": "game-log-5/2026-11-29/covers/02-wants-and-fears.jpg",
+      "bytes": 355124,
+      "sha256": "5638ab44844f16752dd1c892d7444d7d3c60189c0fa8e9d5cac65afd01b91aa6"
+    },
+    {
+      "clip": "02-wants-and-fears",
+      "kind": "captionsFile",
+      "path": "game-log-5/2026-11-29/captions/02-wants-and-fears.srt",
+      "bytes": 1616,
+      "sha256": "56f08587aae528791cd00c5e9dc1a1c13d2f0159601da94f6d3d45deb9853d36"
+    },
+    {
+      "clip": "03-thought-bubbles",
+      "kind": "cover",
+      "path": "game-log-5/2026-11-29/covers/03-thought-bubbles.jpg",
+      "bytes": 297297,
+      "sha256": "a2a5441601fd12a10239f4af8135407d54f4a9ebd92cdf750c1f105346ec6e21"
+    },
+    {
+      "clip": "03-thought-bubbles",
+      "kind": "captionsFile",
+      "path": "game-log-5/2026-11-29/captions/03-thought-bubbles.srt",
+      "bytes": 1656,
+      "sha256": "c557ee348be3c04a82d984fe727c189ae5fe225b095dbb6c527b715b42f25596"
+    },
+    {
+      "clip": "04-how-much-drama",
+      "kind": "cover",
+      "path": "game-log-5/2026-11-29/covers/04-how-much-drama.jpg",
+      "bytes": 303699,
+      "sha256": "025db1f5a8303186c501dcdb5be08b394d6a19121eca0abde8568681ad6cf1a8"
+    },
+    {
+      "clip": "04-how-much-drama",
+      "kind": "captionsFile",
+      "path": "game-log-5/2026-11-29/captions/04-how-much-drama.srt",
+      "bytes": 2382,
+      "sha256": "7602047382730fe9aac4bea90b3eb2b3d134160dbd447b6e20cfbfd52ec112cd"
+    },
+    {
+      "clip": "05-into-the-woods",
+      "kind": "cover",
+      "path": "game-log-5/2026-11-29/covers/05-into-the-woods.jpg",
+      "bytes": 324294,
+      "sha256": "ddf4cae00991ca5bd457a62a6b5894bfe53c8283164ad329398502189a89694e"
+    },
+    {
+      "clip": "05-into-the-woods",
+      "kind": "captionsFile",
+      "path": "game-log-5/2026-11-29/captions/05-into-the-woods.srt",
+      "bytes": 2162,
+      "sha256": "40cc02971321153695df76d0a607287c85c373eab01e822d3169429e21583713"
+    }
+  ]
+}
